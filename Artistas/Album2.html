@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Everything</title>
+    <link rel="stylesheet" href="../Global/global.css">
+    <link rel="stylesheet" href="Album2.css">
+    <link rel="shortcut icon" href="../img/logoMusicHub.png" type="image/x-icon">
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <header class="header">
+        <input type="text" placeholder="Buscar" id="input-buscar">
+        <a href="" id="menu">
+            <img id="menu-img" src="../img/icones/menu.svg" alt="Menu">
+        </a>
+    </header>
+
+    <aside>
+        <div class="topo">
+            <h1>MusicHub</h1>
+        </div>
+
+        <div class="conteudo">
+            <h3 class="item-menu">Menu</h3>
+            <a href="../Home/index.html" class="item-menu">
+                <img src="../img/icones/exploreIcon.svg" alt="">
+                <span>Explore</span>
+            </a>
+            <a href="../Generos/genero.html" class="item-menu">
+                <img src="../img/icones/generoIcon.svg" alt="">
+                <span>Gênero</span>
+            </a>
+            <a href="../Álbuns/albuns.html" class="item-menu">
+                <img src="../img/icones/albunsIcon.svg" alt="">
+                <span>Álbuns</span>
+            </a>
+            <a href="../Artistas/artistas.html" class="item-menu ativo">
+                <img src="../img/icones/artistasIcon.svg" alt="">
+                <span>Artistas</span>
+            </a>
+            <a href="../Social/social.html" class="item-menu">
+                <img src="../img/icones/socialIcon.svg" alt="">
+                <span>Social</span>
+            </a>
+
+            <h3 class="item-menu">Biblioteca</h3>
+            <a href="" class="item-menu">
+                <img src="../img/icones/recentesIcon.svg" alt="">
+                <span>Recentes</span>
+            </a>
+            <a href="../Playrists/playrist.html" class="item-menu">
+                <img src="../img/icones/baixadosIcon.svg" alt="">
+                <span>Baixados</span>
+            </a>
+            <a href="../Playrists/playrist.html" class="item-menu">
+                <img src="../img/icones/favoritosIcon.svg" alt="">
+                <span>Favoritos</span>
+            </a>
+
+            <h3 class="item-menu">Playlists</h3>
+            <a href="" class="item-menu">
+                <img src="../img/icones/favoritosIcon.svg" alt="">
+                <span>Favoritos</span>
+            </a>
+            <a href="" class="item-menu">
+                <img src="../img/icones/iconePlayrist.png" alt="">
+                <span>Playlist 1</span>
+            </a>
+            <a href="" class="item-menu">
+                <img src="../img/icones/iconePlayrist.png" alt="">
+                <span>Playlist 2</span>
+            </a>
+        </div>
+    </aside>
+
+       <!-- CONTEÚDO PRINCIPAL DO ALBUM -->
+    <main>
+
+          <div class="voltar">
+        <button><img src="../img/icones/sair.svg" alt=""></button>
+        <nav></nav>
+    </div>
+
+        <!-- Album e informações -->
+        <section class="album-informacoes">
+            <div class="album-capa">
+
+                <img src="../img/25684660369884281.jpg"
+                    alt="Capa do álbum My Everything">
+            </div>
+
+            <div class="album-dados">
+                <h1>My Everything</h1>
+                <h2>Ariana Grande</h2>
+                <p>22 Aug 2014</p>
+            </div>
+
+        </section>
+
+        <section class="lista-musicas">
+
+            <!-- Musica 1 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Intro</h3>
+                    <p>Ariana Grande</p>
+                </div>
+                <span class="duracao">1:19</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 2 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Problem</h3>
+                    <p>Ariana Grande - feat. Iggy Azalea</p>
+                </div>
+                <span class="duracao">3:13</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 3 -->
+            <div class="musica">
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>One Last Time</h3>
+                    <p>Ariana Grande</p>
+                </div>
+                <span class="duracao">3:17</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 4 -->
+            <div class="musica">
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Why Try</h3>
+                    <p>Ariana Grande</p>
+                </div>
+                <span class="duracao">3:31</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 5 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Break Free</h3>
+                    <p>Ariana Grande - feat. Zedd</p>
+                </div>
+                <span class="duracao">3:34</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 6 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Best Mistake</h3>
+                    <p>Ariana Grande - feat. Big Sean</p>
+                </div>
+                <span class="duracao">3:53</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Música 7 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Be My Baby</h3>
+                    <p>Ariana Grande - feat. Cashmere Cat</p>
+                </div>
+                <span class="duracao">3:37</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Música 8 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Break Your Heart Right Back</h3>
+                    <p>Ariana Grande - feat. Childish Gambino</p>
+                </div>
+                <span class="duracao">4:13</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 9 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Love Me Harder</h3>
+                    <p>Ariana Grande - feat. The Weeknd</p>
+                </div>
+                <span class="duracao">3:56</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 10 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Just A Little Bit Of Your Heart</h3>
+                    <p>Ariana Grande</p>
+                </div>
+                <span class="duracao">3:52</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 11 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Hands On Me</h3>
+                    <p>Ariana Grande - feat. A$AP Ferg</p>
+                </div>
+                <span class="duracao">3:12</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Música 12 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>My Everything</h3>
+                    <p>Ariana Grande</p>
+                </div>
+                <span class="duracao">2:48</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 13 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Bang Bang</h3>
+                    <p>Ariana Grande - feat. Jessie J, Nicki Minaj</p>
+                </div>
+                <span class="duracao">3:19</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 14 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>Only 1</h3>
+                    <p>Ariana Grande</p>
+                </div>
+                <span class="duracao">3:13</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+            <!-- Musica 15 -->
+            <div class="musica">
+
+                <button class="botao-musica" type="button">
+                    <i class="fa-solid fa-wave-square"></i>
+                </button>
+
+                <img class="capa-musica"
+                    src="../img/25684660369884281.jpg"
+                    alt="">
+
+                <div class="musica-dados">
+                    <h3>You Don't Know Me</h3>
+                    <p>Ariana Grande</p>
+                </div>
+                <span class="duracao">3:53</span>
+
+                <button class="favorito" type="button" aria-label="Favoritar">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+                <button class="opcoes-musica" type="button" aria-label="Opções">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    
+     <footer class="footer">
+                <div class="footer-cima">
+                    <img class="logo-footer" src="../img/Logo Quad.png" alt="">
+                    <div class="footer-cima-dir">
+                        <h3>Quem somos</h3>
+                        <p></p>
+                        <a href="">Musichub</a>
+                        <a href="">Fale Conosco</a>
+                        <h3>Fique por dentro</h3>
+                        <div class="icones-footer">
+                            <a href=""><img src="../img/icones/Face.svg" alt=""></a>
+                    <a href=""><img src="../img/icones/Instagram.svg" alt=""></a>
+                    <a href=""><img src="../img/icones/Linkedin.svg" alt=""></a>
+                </div>
+            </div>
+        </div>
+        <span class="traco2"></span>
+        <div class="footer-baixo">
+            <p>©MusicHub</p>
+            <div class="esq">
+                <a href="">Acessibilidade</a>
+                <a href="">Política de Privacidade</a>
+                <a href="">Política de Privacidade</a>
+            </div>
+            
+        </div>
+    </footer>
+
+    <script src="Album2.js"></script>
+
+</body>
+</html>
