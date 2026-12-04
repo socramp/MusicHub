@@ -1,0 +1,243 @@
+.banner {
+    background-image: url(../img/banner-explore.png);
+    width: 100%;
+    min-height: calc(100vh - var(--altura-header));
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+    padding: 40px 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info-banner {
+    max-width: 600px;
+}
+
+.info-banner h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    color: var(--branco);
+    margin-bottom: 10px;
+    margin-top: 9.26vh;
+    line-height: 1.1;
+}
+
+.info-banner h2 {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    color: #CCCCCC;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.banner-button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.banner-button button {
+    width: 180px;
+    padding: 12px 20px;
+}
+
+.coracao {
+    border: 2px solid var(--destaque);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    transition: transform 0.2s ease;
+}
+
+.coracao:hover {
+    transform: scale(1.05);
+}
+
+.coracao img {
+    width: 100%;
+    height: 100%;
+}
+
+/*===================================================================================*/
+article{
+    padding: 30px 50px 30px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 4vh;
+}
+.card {
+    width: 100%;
+    background-color: var(--fundoAzul);
+    border-radius: 15px;
+    box-shadow: -7px 4px 7px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+}
+
+.texto-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+/* Agrupamento de estilos genéricos dos links */
+.texto-card a,
+.cantores a,
+.musicas a {
+    text-decoration: none;
+    color: var(--branco);
+}
+
+.cantores a,
+.musicas a {
+    font-size: 0.9rem;
+}
+
+/* Agrupamento do padding interno dos containers */
+.card-fundo,
+.card-fundo-musicas {
+    padding: 20px 0;
+}
+
+.card-fundo {
+    display: flex;
+    gap: 50px;
+}
+
+.card-fundo-musicas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.cantores a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 120px;
+}
+
+.musicas a {
+    display: flex;
+    gap: 5px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.cantores img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+/*----------------------------------------------------------------------------------*/
+.genero{
+    padding: 7px 45px;
+    width: fit-content;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.genero a{
+    font-weight: 700;
+    justify-self: center;
+    text-decoration: none;
+}
+/*-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=-=-==-=-=-=-=-=-==-=-=-=-=-=-=-=-=-*/
+.rock, .rock a{
+    background-color: #C6284F;
+    color: #5D1124;
+}
+
+.pop, .pop a{
+    background-color: #E85D9E;
+    color: #5D213D;
+}
+
+.mpb, .mpb a{
+    background-color: #3A9B78;
+    color: #1C4E53;
+}
+
+.rap, .rap a{
+    background-color: #7654C8;
+    color: #402169;
+}
+
+.jazz, .jazz a{
+    background-color: #C9A227;
+    color: 463911;
+}
+
+.funk, .funk a{
+    background-color: #C83D79;
+    color: #5D1D39;
+}
+
+.indie, .indie a{
+    background-color: #719B7A;
+    color: #29372C;
+}
+
+.blues, .blues a{
+    background-color: #3978B8;
+    color: #12273C;
+}
+
+.sertanejo, .sertanejo a{
+    background-color: #B86B4B;
+    color: #4D2C1F;
+}
+
+.metal, .metal a{
+    background-color: #667085;
+    color: #242830;
+}
+
+.reb, .reb a{
+    background-color: #9B4D73;
+    color: #4B2135;
+}
+
+.punk, .punk a{
+    background-color: #D66A32;
+    color: #683419;
+}
+
+.eletronica, .eletronica a{
+    background-color: #35B9C8;
+    color: #1C4E53;
+}
+
+.reggae, .reggae a{
+    background-color: #78944A;
+    color: #1C4E53;
+}
+
+.kpop, .kpop a{
+    background-color: #B66ED1;
+    color: #5A3667;
+}
+
+.classico, .classico a{
+    background-color: #C8B98A;
+    color: #524D3B;
+}
+
+.lofi .lofi a{
+    background-color: #8E82B5;
+    color: #443E56;
+}
+
+.gospel, .gospel a{
+    background-color: #5C9BC4;
+    color: #2D4859;
+}
