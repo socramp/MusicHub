@@ -1,0 +1,411 @@
+
+/*==================== BANNER ====================*/
+
+.banner {
+    position: relative;
+    width: 67%;
+    aspect-ratio: 915 / 343;
+    margin: 7% 0 0 25%;
+
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.banner > img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+.banner-conteudo {
+    position: relative;
+    z-index: 1;
+
+    width: 45%;
+    margin-left: 13%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.banner-conteudo h1 {
+    font-weight: 250;
+    margin: 0 0 10px;
+    padding-bottom: 5%;
+}
+
+.banner-conteudo h2 {
+    padding: 0 0 3% 5%;
+}
+
+.banner-conteudo p {
+    padding: 0 0 5% 5%;
+    font-weight: 200;
+}
+
+.banner-conteudo .btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 0.67rem;
+    margin: 0 0 2% 5%;
+    padding: 10px 20px;
+}
+
+
+/*==================== SALAS DE ESCUTA ====================*/
+
+.sala {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    width: 67%;
+    margin: 35px 0 0 25%;
+
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/*==================== CARDS DAS SALAS ====================*/
+
+.criar-sala,
+.entrar-sala {
+    position: relative;
+
+    height: 190px;
+    min-width: 0;
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* Imagens de fundo */
+
+.criar-sala > img:first-child,
+.entrar-sala > img:first-child {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: 0;
+}
+
+
+/* Conteúdo interno dos dois cards */
+
+.conteudo-criar-sala,
+.entrar-sala {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    gap: 15px;
+
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+/* Conteúdo de criação */
+
+.conteudo-criar-sala {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    min-height: 0;
+}
+
+
+/*==================== TOPO DAS SALAS ====================*/
+
+.sala .topo {
+    position: relative;
+    z-index: 1;
+
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    grid-template-rows: auto auto;
+
+    column-gap: 15px;
+    align-content: center;
+    min-width: 0;
+}
+
+.sala .topo img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    width: 65px;
+    height: auto;
+
+    align-self: center;
+}
+
+.sala .topo h2 {
+    grid-column: 2;
+    grid-row: 1;
+
+    align-self: end;
+
+    margin: 0 0 5px;
+    font-size: 1.1rem;
+}
+
+.sala .topo p {
+    grid-column: 2;
+    grid-row: 2;
+
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 300;
+}
+
+
+/*==================== FORMULÁRIOS ====================*/
+
+.sala .forms {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    align-self: end;
+}
+
+.sala .forms form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+
+    gap: 10px;
+    align-items: center;
+}
+
+.sala .forms input {
+    width: 100%;
+    min-width: 0;
+
+    box-sizing: border-box;
+    padding: 10px;
+
+    border: 1px solid #FFFFFF55;
+    border-radius: 8px;
+
+    background: transparent;
+    color: white;
+    outline: none;
+}
+
+.sala .forms input::placeholder {
+    color: #FFFFFF95;
+}
+
+.sala .forms button,
+.sala .forms label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px 18px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: var(--destaque);
+    color: white;
+
+    font-size: 0.8rem;
+    font-weight: 500;
+
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+
+/*==================== PLAYLISTS COMPARTILHADAS ====================*/
+
+.compartilhada {
+    width: 67%;
+    margin: 37px 0 0 25%;
+    box-sizing: border-box;
+}
+
+.compartilhada h3 {
+    font-weight: 500;
+    padding-bottom: 1.5%;
+}
+
+.compartilhada p {
+    font-weight: 200;
+}
+
+
+/* Organização dos cinco cards */
+
+.playlists-compartilhadas {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    gap: 1%;
+    width: 100%;
+
+    align-items: stretch;
+}
+
+
+/*==================== CARD INDIVIDUAL ====================*/
+
+.card-compartilhada {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+    height: 300px;
+
+    background-color: var(--fundoAzul);
+    border-radius: 10px;
+
+    box-shadow: -10px 10px 10px rgba(0, 0, 0, 0.3);
+
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+
+/*==================== IMAGEM DO CARD ====================*/
+
+.banner-card {
+    position: relative;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+#bannerzinho {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 1.7 / 1;
+
+    object-fit: cover;
+}
+
+#favorito {
+    position: absolute;
+
+    width: 1.8rem;
+
+    top: 10px;
+    right: 8px;
+
+    z-index: 1;
+}
+
+.banner-card h4 {
+    position: absolute;
+
+    bottom: 8px;
+    left: 10px;
+
+    margin: 0;
+    color: white;
+
+    z-index: 1;
+}
+
+
+/*==================== CONTEÚDO DO CARD ====================*/
+
+.conteudo-compartilhada {
+    padding: 8px 10px;
+    margin: 0;
+
+    font-size: 14px;
+
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+
+
+/* Pessoas */
+
+.pessoas {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pessoas p {
+    padding-top: 0.3rem;
+}
+
+
+/* Fotos dos usuários */
+
+.bolinhas {
+    display: flex;
+    align-items: center;
+    margin-top: 0.4rem;
+}
+
+.bolinhas img {
+    width: 23px;
+    height: 23px;
+
+    object-fit: cover;
+
+    border: 2px solid #080D20;
+    border-radius: 50%;
+
+    margin-left: -7px;
+}
+
+.bolinhas img:first-child {
+    margin-left: 0;
+}
+
+
+/* Descrição */
+
+.descricao-compartilhada {
+    padding: 6px 0 0;
+}
+
+.descricao-compartilhada > p {
+    display: -webkit-box;
+
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    margin: 0;
+}
+
+
+/* Gêneros */
+
+.conteudo-descricao-compartilhada {
+    display: flex;
+    align-items: center;
+
+    padding: 5px 0 0;
+
+    color: #FFFFFF95;
+    gap: 4px;
+}
+
+.conteudo-descricao-compartilhada p {
+    margin: 0;
+}
